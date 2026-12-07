@@ -221,6 +221,9 @@ h1 {
 }
 /* A meme is a tile: the poster opens it with the name over its top, the bar under it launches, stars and copies. */
 .grid li {
+  /* The row under the poster is one size: the launch as tall as the star and copy buttons are square. */
+  --button: 36px;
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   border: 1px solid var(--ink-3);
@@ -266,7 +269,7 @@ h1 {
   text-overflow: ellipsis;
   pointer-events: none;
 }
-/* Every button under a meme is 36px high: a thumb on a phone hits it, not its neighbour. */
+/* Every button under a meme is square, 36px (30px in a narrow tile): a thumb on a phone hits it, not its neighbour. */
 .bar {
   display: flex;
   align-items: center;
@@ -276,7 +279,7 @@ h1 {
 .bar .go {
   flex: 1;
   min-width: 0;
-  height: 36px;
+  height: var(--button);
   padding: 2px 3px 0;
   border: 0;
   border-radius: 4px;
@@ -305,9 +308,9 @@ h1 {
 }
 .bar .star {
   flex-shrink: 0;
-  min-width: 28px;
-  height: 36px;
-  padding: 0 2px;
+  width: var(--button);
+  height: var(--button);
+  padding: 0;
   border: 1px solid var(--ink-3);
   border-radius: 4px;
   background: transparent;
@@ -326,10 +329,22 @@ h1 {
 }
 .bar .copy.small {
   flex-shrink: 0;
-  width: 28px;
-  height: 36px;
+  width: var(--button);
+  height: var(--button);
   background-size: 16px 16px;
   touch-action: manipulation;
+}
+/* Twitch's 318px panel holds two narrow tiles: smaller squares leave «На стрім» room to be read whole. */
+@container (max-width: 160px) {
+  .bar {
+    --button: 30px;
+  }
+  .bar .go {
+    font-size: 13px;
+  }
+  .bar .copy.small {
+    background-size: 14px 14px;
+  }
 }
 
 /* What came of a tap in the list, over the bottom of the panel where a phone shows it. */

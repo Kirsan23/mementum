@@ -293,8 +293,10 @@ h1 {
   box-shadow: 0 0 6px rgb(255 106 61 / 0.4);
   touch-action: manipulation;
 }
-/* The play sign drawn, not typed: narrower than ▶ and the same in every font. */
-.bar .go::before {
+/* The play sign drawn, not typed: narrower than ▶ and the same in every font. The card's own button has it too
+   while it sends the meme to the stream (not while it copies a chat command). */
+.bar .go::before,
+#launch[data-play="true"]::before {
   content: "";
   display: inline-block;
   margin-right: 3px;

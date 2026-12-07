@@ -1,0 +1,173 @@
+/* The site wears the Twitch panel's look (panel.css) on a wider page: a column for phones, more memes in a row on
+   a desktop, and a card that plays the meme with its sound. */
+html,
+body {
+  font-size: 15px;
+}
+
+.site {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px 16px 10px;
+  gap: 12px;
+}
+
+.site .logo {
+  width: 40px;
+  height: 40px;
+}
+.site h1 {
+  font-size: 34px;
+}
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.tagline {
+  margin: 0;
+  color: var(--gold);
+  font: var(--pixel);
+  font-size: 17px;
+}
+.site .lamp {
+  font-size: 18px;
+}
+
+.account {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.account .who {
+  color: var(--muted);
+}
+.account button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--ink-3);
+  border-radius: 5px;
+  background: transparent;
+  font: var(--pixel);
+  font-size: 18px;
+}
+.account button.action {
+  width: auto;
+  border: 0;
+  background: var(--violet);
+}
+
+.site .tabs button {
+  font-size: 20px;
+}
+
+.site .grid {
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.site .sheet {
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.site .sheet-body {
+  max-width: 560px;
+  border: 2px solid var(--violet);
+  border-radius: 10px;
+  padding: 14px;
+}
+.sheet-video {
+  width: 100%;
+  max-height: 60vh;
+  border-radius: 6px;
+  background: #000;
+}
+.site .sheet-poster {
+  max-height: 320px;
+}
+
+.site .foot {
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 -16px -10px;
+  padding: 6px 16px 10px;
+}
+.privacy {
+  color: var(--muted);
+  font-size: 13px;
+}
+.privacy:hover {
+  color: var(--cream);
+}
+
+/* The header: the name with the memes' state beside it on the left; the language and the sign-in in one row on
+   the right. On a phone that row moves under the name. */
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.title-row .lamp {
+  margin-left: 0;
+  font-size: 15px;
+}
+.head-side {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.site .langs {
+  display: inline-flex;
+  gap: 0;
+  border: 1px solid var(--ink-3);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.site .langs button {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 0;
+  font-size: 13px;
+}
+.site .langs button + button {
+  border-left: 1px solid var(--ink-3);
+}
+.site .langs button[aria-pressed="true"] {
+  background: rgb(160 123 255 / 0.25);
+  color: var(--cream);
+}
+@media (max-width: 560px) {
+  .site .head {
+    flex-wrap: wrap;
+  }
+  .head-side {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .head-side .account {
+    flex: 1;
+  }
+}
+/* A long nick is cut with «…» rather than pushing the sign-out button onto two lines. */
+.head-side .account {
+  min-width: 0;
+}
+.head-side .langs,
+.account button {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+.account .who {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site .bar .title {
+  font-size: 13px;
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="mementum-main" content="https://memes.strimafon.workers.dev/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>MEMEntum</title>
+    <link rel="icon" href="icon-64.png" />
+    <link rel="stylesheet" href="panel.css" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <main class="panel site">
+      <header class="head">
+        <img class="logo" src="icon-64.png" alt="" width="40" height="40" />
+        <div class="brand">
+          <div class="title-row">
+            <h1>MEMEntum</h1>
+            <span class="lamp" id="lamp" data-tone="off"></span>
+          </div>
+          <p class="tagline" id="tagline"></p>
+        </div>
+        <div class="head-side">
+          <div class="langs" role="group" aria-label="Мова / Язык / Language">
+            <button type="button" data-lang="uk" lang="uk" title="Українська" aria-label="Українська" aria-pressed="true">Укр</button>
+            <button type="button" data-lang="ru" lang="ru" title="Русский" aria-label="Русский" aria-pressed="false">Рус</button>
+            <button type="button" data-lang="en" lang="en" title="English" aria-label="English" aria-pressed="false">Eng</button>
+          </div>
+          <div class="account" id="account"></div>
+        </div>
+      </header>
+      <nav class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab-catalog" data-tab="catalog" aria-selected="true"></button>
+        <button type="button" role="tab" id="tab-favourites" data-tab="favourites" aria-selected="false"></button>
+        <button type="button" role="tab" id="tab-mine" data-tab="mine" aria-selected="false"></button>
+      </nav>
+      <p class="wait" id="wait" hidden></p>
+      <div class="share" id="share" hidden>
+        <h2 id="share-title"></h2>
+        <p id="share-why"></p>
+        <button type="button" class="action" id="share-button"></button>
+      </div>
+
+      <section class="page" id="page-catalog" role="tabpanel" aria-labelledby="tab-catalog">
+        <div class="tools">
+          <input type="search" id="search" autocomplete="off" />
+          <button type="button" class="random" id="random"></button>
+        </div>
+        <div class="moods" id="moods"></div>
+        <p class="note" id="catalog-note"></p>
+        <ul class="grid" id="grid"></ul>
+      </section>
+
+      <section class="page" id="page-favourites" role="tabpanel" aria-labelledby="tab-favourites" hidden>
+        <p class="note" id="favourites-hint"></p>
+        <p class="result" id="favourites-note" role="status"></p>
+        <ul class="favourites" id="favourites"></ul>
+      </section>
+
+      <section class="page" id="page-mine" role="tabpanel" aria-labelledby="tab-mine" hidden>
+        <ul class="mine" id="mine"></ul>
+      </section>
+
+      <p class="toast" id="toast" role="status" hidden></p>
+      <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+        <div class="sheet-body">
+          <video class="sheet-video" id="sheet-video" controls playsinline preload="metadata" hidden></video>
+          <img class="sheet-poster" id="sheet-poster" alt="" />
+          <h2 id="sheet-title"></h2>
+          <div class="chat-line">
+            <span class="note" id="sheet-chat-label"></span>
+            <code id="sheet-command"></code>
+            <span id="sheet-copy"></span>
+          </div>
+          <button type="button" class="action" id="launch"></button>
+          <button type="button" class="favourite" id="favourite" aria-pressed="false"></button>
+          <p class="result" id="result" role="status"></p>
+          <button type="button" class="close" id="close"></button>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <a class="privacy" id="privacy" href="https://mementum.pages.dev/" target="_blank" rel="noopener"></a>
+      </footer>
+    </main>
+    <script src="site.js"></script>
+  </body>
+</html>

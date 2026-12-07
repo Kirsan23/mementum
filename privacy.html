@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MEMEntum — політика конфіденційності</title>
+    <meta name="robots" content="noindex" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #120e17;
+        --cream: #f6ead2;
+        --muted: #b3a9bf;
+        --violet: #a07bff;
+        --gold: #e8c547;
+      }
+      body {
+        margin: 0;
+        background: var(--ink);
+        color: var(--cream);
+        font: 16px/1.55 system-ui, 'Segoe UI', sans-serif;
+      }
+      main {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 32px 16px 48px;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 28px;
+        line-height: 1.2;
+      }
+      .updated {
+        margin: 0 0 12px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      nav {
+        margin: 0 0 20px;
+        font-size: 14px;
+      }
+      section {
+        padding: 20px 0;
+        border-top: 1px solid rgba(160, 123, 255, 0.35);
+      }
+      h2 {
+        margin: 0 0 8px;
+        color: var(--gold);
+        font-size: 18px;
+      }
+      h3 {
+        margin: 16px 0 4px;
+        font-size: 16px;
+      }
+      ul {
+        margin: 4px 0;
+        padding-left: 20px;
+      }
+      a {
+        color: var(--violet);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>MEMEntum</h1>
+      <p class="updated">Меми на стрімі каналу KIRsan23 (розширення Twitch, сайт <a href="https://memes.strimafon.workers.dev/">memes.strimafon.workers.dev</a> і команда <code>!мем</code> у чаті) · оновлено 06.12.2026</p>
+      <nav><a href="#uk">Українська</a> · <a href="#en">English</a> · <a href="#ru">Русский</a></nav>
+
+      <section id="uk" lang="uk">
+        <h2>Політика конфіденційності</h2>
+        <p>MEMEntum дає глядачам запускати короткі меми на стрімі KIRsan23. Щоб працювали черга, ліміти й історія, ми зберігаємо мінімум даних.</p>
+        <h3>Що зберігаємо</h3>
+        <ul>
+          <li>Ваш Twitch ID — числовий ідентифікатор акаунта. Панель отримує його, лише коли ви самі погодитеся поділитися ним у вікні Twitch; сайт — коли ви входите через Twitch (тоді ще й нік).</li>
+          <li>Якщо стример дозволив надсилати меми з сайту без входу — випадковий ідентифікатор пристрою, який сайт створює у вашому браузері. Він не пов'язаний з вами й нічим іншим.</li>
+          <li>Ваш нікнейм Twitch — тільки для замовлень через чат (<code>!мем</code>), щоб відповісти вам і показати журнал стримеру.</li>
+          <li>Замовлення: який мем, коли, і чим скінчилося (показано, відмовлено і чому).</li>
+          <li>Обрані: до 10 мемів, які ви самі додали на сайті або в панелі, разом з вашим Twitch ID — щоб команда <code>!мем 3</code> у чаті запускала саме ваш мем №3.</li>
+          <li>Блокування: якщо стример або модератор заблокує вам меми — ваш ID, строк і причина.</li>
+        </ul>
+        <h3>Навіщо</h3>
+        <ul>
+          <li>Ставити меми в чергу й показувати на стрімі.</li>
+          <li>Рахувати ліміти (наприклад, один мем на кілька хвилин) і перевіряти, чи ви фоловер каналу.</li>
+          <li>Показати вам ваші замовлення за добу у вкладці «Історія».</li>
+          <li>Давати стримеру керувати мемами: пауза, пропуск, блокування.</li>
+        </ul>
+        <h3>Чого не робимо</h3>
+        <ul>
+          <li>Не збираємо пошту, справжнє ім'я чи платіжні дані; сервіс мемів сам не записує IP-адреси.</li>
+          <li>Без cookies, реклами й аналітики. Дані не продаємо й нікому не передаємо.</li>
+          <li>Вибрана мова, вхід через Twitch (токен Twitch, який показує лише, хто ви) та ідентифікатор пристрою зберігаються лише у вашому браузері. «Вийти» на сайті видаляє вхід і просить Twitch його анулювати.</li>
+          <li>Для мемів без входу сервіс тримає скорочений хеш IP-адреси лише в пам'яті, щоб ліміти не можна було обійти новим пристроєм; у базу він не записується й зникає сам.</li>
+        </ul>
+        <h3>Де і скільки</h3>
+        <ul>
+          <li>Дані лежать у базі сервісу мемів на Cloudflare і в журналі програми стримера (останні 200 замовлень).</li>
+          <li>Через 90 днів замовлення автоматично знеособлюються: ваш ID і нікнейм видаляються, лишається тільки статистика мемів (який мем, коли й чим скінчилося) без жодного зв'язку з вами. Блокування видаляються, коли скінчиться їхній строк або стример їх зніме.</li>
+          <li>Обрані зберігаються, доки ви їх не приберете; коли ви приберете всі, запис видаляється повністю.</li>
+          <li>Twitch передає ваш ID за його правилами; Cloudflare обробляє технічні дані запитів (наприклад, IP) за своєю політикою.</li>
+        </ul>
+        <h3>Видалити дані</h3>
+        <p>Напишіть на <a href="mailto:kirsan23stream@gmail.com">kirsan23stream@gmail.com</a> зі своїм нікнеймом Twitch — видалимо ваші замовлення протягом 7 днів. Відкликати доступ до ID можна в налаштуваннях Twitch: «Підключення» → «Розширення».</p>
+      </section>
+
+      <section id="en" lang="en">
+        <h2>Privacy policy</h2>
+        <p>MEMEntum lets viewers play short memes on KIRsan23's stream. To run the queue, the limits and the history, we keep as little data as possible.</p>
+        <h3>What we keep</h3>
+        <ul>
+          <li>Your Twitch ID, the number of your account. The panel gets it only after you agree to share it in Twitch's own window; the site gets it (and your nickname) when you sign in with Twitch.</li>
+          <li>If the streamer allows sending memes from the site without signing in, a random device id the site creates in your browser. It is not linked to you or to anything else.</li>
+          <li>Your Twitch nickname, only for chat orders (<code>!мем</code>), to reply to you and show the streamer the log.</li>
+          <li>Orders: which meme, when, and how it ended (played, or refused and why).</li>
+          <li>Favourites: up to 10 memes you added yourself on the site or in the panel, with your Twitch ID, so that <code>!meme 3</code> in chat plays your own meme #3.</li>
+          <li>Blocks: if the streamer or a moderator blocks your memes, your ID, the term and the reason.</li>
+        </ul>
+        <h3>Why</h3>
+        <ul>
+          <li>To queue memes and show them on stream.</li>
+          <li>To apply limits (for example, one meme every few minutes) and check that you follow the channel.</li>
+          <li>To show you your orders of the last day in the History tab («Історія»).</li>
+          <li>To let the streamer control memes: pause, skip, block.</li>
+        </ul>
+        <h3>What we don't do</h3>
+        <ul>
+          <li>We don't collect e-mail, real names or payment data; the meme service itself does not record IP addresses.</li>
+          <li>No cookies, ads or analytics. We don't sell or share the data with anyone.</li>
+          <li>The language you pick, your Twitch sign-in (a Twitch token that only tells who you are) and the device id are kept only in your browser. «Sign out» on the site removes the sign-in and asks Twitch to revoke it.</li>
+          <li>For memes sent without signing in, the service keeps a short hash of the IP address in memory only, so a new device does not get around the limits; it is never written to the database and goes away by itself.</li>
+        </ul>
+        <h3>Where and how long</h3>
+        <ul>
+          <li>The data is kept in the meme service's database on Cloudflare and in the streamer's app log (the last 200 orders).</li>
+          <li>After 90 days orders are anonymised automatically: your ID and nickname are deleted and only meme statistics remain (which meme, when and how it ended), with no link to you. Blocks are deleted when they run out or the streamer lifts them.</li>
+          <li>Favourites are kept until you remove them; once you remove them all, the record is deleted entirely.</li>
+          <li>Twitch shares your ID under its own rules; Cloudflare handles technical request data (such as IP) under its own policy.</li>
+        </ul>
+        <h3>Deleting your data</h3>
+        <p>Write to <a href="mailto:kirsan23stream@gmail.com">kirsan23stream@gmail.com</a> with your Twitch nickname and we will delete your orders within 7 days. You can revoke access to your ID in Twitch settings: Connections → Extensions.</p>
+      </section>
+
+      <section id="ru" lang="ru">
+        <h2>Политика конфиденциальности</h2>
+        <p>MEMEntum позволяет зрителям запускать короткие мемы на стриме KIRsan23. Чтобы работали очередь, лимиты и история, мы храним минимум данных.</p>
+        <h3>Что храним</h3>
+        <ul>
+          <li>Ваш Twitch ID — числовой идентификатор аккаунта. Панель получает его, только когда вы сами согласитесь поделиться им в окне Twitch; сайт — когда вы входите через Twitch (тогда ещё и ник).</li>
+          <li>Если стример разрешил отправлять мемы с сайта без входа — случайный идентификатор устройства, который сайт создаёт в вашем браузере. Он не связан с вами и ни с чем другим.</li>
+          <li>Ваш никнейм Twitch — только для заказов через чат (<code>!мем</code>), чтобы ответить вам и показать журнал стримеру.</li>
+          <li>Заказы: какой мем, когда и чем закончилось (показан, отказано и почему).</li>
+          <li>Избранное: до 10 мемов, которые вы сами добавили на сайте или в панели, вместе с вашим Twitch ID — чтобы команда <code>!мем 3</code> в чате запускала именно ваш мем №3.</li>
+          <li>Блокировки: если стример или модератор заблокирует вам мемы — ваш ID, срок и причина.</li>
+        </ul>
+        <h3>Зачем</h3>
+        <ul>
+          <li>Ставить мемы в очередь и показывать на стриме.</li>
+          <li>Считать лимиты (например, один мем в несколько минут) и проверять, что вы фолловер канала.</li>
+          <li>Показать вам ваши заказы за сутки во вкладке «История».</li>
+          <li>Давать стримеру управлять мемами: пауза, пропуск, блокировка.</li>
+        </ul>
+        <h3>Чего не делаем</h3>
+        <ul>
+          <li>Не собираем почту, настоящее имя и платёжные данные; сервис мемов сам не записывает IP-адреса.</li>
+          <li>Без cookies, рекламы и аналитики. Данные не продаём и никому не передаём.</li>
+          <li>Выбранный язык, вход через Twitch (токен Twitch, который говорит только, кто вы) и идентификатор устройства хранятся только в вашем браузере. «Выйти» на сайте удаляет вход и просит Twitch его аннулировать.</li>
+          <li>Для мемов без входа сервис держит сокращённый хеш IP-адреса только в памяти, чтобы лимиты нельзя было обойти новым устройством; в базу он не записывается и исчезает сам.</li>
+        </ul>
+        <h3>Где и сколько</h3>
+        <ul>
+          <li>Данные лежат в базе сервиса мемов на Cloudflare и в журнале программы стримера (последние 200 заказов).</li>
+          <li>Через 90 дней заказы автоматически обезличиваются: ваш ID и никнейм удаляются, остаётся только статистика мемов (какой мем, когда и чем закончилось) без всякой связи с вами. Блокировки удаляются, когда истечёт срок или стример их снимет.</li>
+          <li>Избранное хранится, пока вы его не уберёте; когда вы уберёте всё, запись удаляется полностью.</li>
+          <li>Twitch передаёт ваш ID по своим правилам; Cloudflare обрабатывает технические данные запросов (например, IP) по своей политике.</li>
+        </ul>
+        <h3>Удалить данные</h3>
+        <p>Напишите на <a href="mailto:kirsan23stream@gmail.com">kirsan23stream@gmail.com</a> со своим никнеймом Twitch — удалим ваши заказы в течение 7 дней. Отозвать доступ к ID можно в настройках Twitch: «Подключения» → «Расширения».</p>
+      </section>
+    </main>
+  </body>
+</html>

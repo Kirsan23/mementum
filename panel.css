@@ -594,28 +594,39 @@ h1 {
   color: var(--muted);
 }
 
+/* The language switch stays at the bottom of the panel, over a solid strip, sized for a thumb on a phone. */
 .foot {
   position: sticky;
   bottom: 0;
   display: flex;
   justify-content: flex-end;
   margin: 0 -10px -8px;
-  padding: 4px 10px 6px;
-  background: linear-gradient(transparent, var(--ink) 35%);
+  padding: 10px 10px 8px;
+  background: linear-gradient(rgb(18 14 23 / 0), var(--ink) 10px);
 }
 .langs {
-  display: flex;
-  gap: 2px;
+  display: inline-flex;
+  border: 1px solid var(--ink-3);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--ink-2);
 }
 .langs button {
-  padding: 1px 6px;
-  border: 1px solid var(--ink-3);
-  border-radius: 3px;
+  min-width: 46px;
+  min-height: 34px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 0;
   background: transparent;
   color: var(--muted);
-  font-size: 11px;
+  font: var(--pixel);
+  font-size: 17px;
+  touch-action: manipulation;
+}
+.langs button + button {
+  border-left: 1px solid var(--ink-3);
 }
 .langs button[aria-pressed="true"] {
-  border-color: var(--violet);
+  background: rgb(160 123 255 / 0.25);
   color: var(--cream);
 }

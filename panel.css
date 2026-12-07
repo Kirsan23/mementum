@@ -198,15 +198,16 @@ h1 {
   display: none;
 }
 
+/* The grid reaches a little into the panel's margin: in Twitch's 318px panel every pixel goes to the launch button. */
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 6px;
-  margin: 0;
+  gap: 5px;
+  margin: 0 -4px;
   padding: 0;
   list-style: none;
 }
-/* A meme is a tile: the poster opens it, the bar under it holds the name, the star and the chat command. */
+/* A meme is a tile: the poster opens it with the name over its top, the bar under it launches, stars and copies. */
 .grid li {
   display: flex;
   flex-direction: column;
@@ -220,8 +221,10 @@ h1 {
   border-color: var(--violet);
 }
 .card {
+  position: relative;
   display: block;
   width: 100%;
+  aspect-ratio: 4 / 3;
   padding: 0;
   border: 0;
   background: var(--ink-3);
@@ -229,61 +232,70 @@ h1 {
 .card img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
   object-fit: cover;
 }
-.bar {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 4px;
-}
-.bar .title {
-  min-width: 0;
-  padding: 0 1px;
-  border: 0;
-  background: none;
+/* The name on a dark band fading into the picture, with a shadow: readable on white and on busy posters. */
+.card .title {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 4px 6px 12px;
+  background: linear-gradient(rgb(18 14 23 / 0.88) 55%, rgb(18 14 23 / 0));
   color: var(--cream);
   font-size: 11px;
-  line-height: 1.2;
+  font-weight: 600;
+  line-height: 1.25;
   text-align: left;
+  text-shadow: 0 1px 2px #000;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  pointer-events: none;
 }
-/* Every button under a meme is at least 36px high: a thumb on a phone hits it, not its neighbour. */
-.bar .line {
+/* Every button under a meme is 36px high: a thumb on a phone hits it, not its neighbour. */
+.bar {
   display: flex;
   align-items: center;
-  gap: 4px;
-}
-.bar .line .title {
-  flex: 1;
+  gap: 3px;
+  padding: 3px;
 }
 .bar .go {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   height: 36px;
-  padding: 2px 4px 0;
+  padding: 2px 3px 0;
   border: 0;
   border-radius: 4px;
   background: var(--ember);
   color: var(--ink);
   font: var(--pixel);
-  font-size: 15px;
+  font-size: 14px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   box-shadow: 0 0 6px rgb(255 106 61 / 0.4);
   touch-action: manipulation;
 }
+/* The play sign drawn, not typed: narrower than ▶ and the same in every font. */
+.bar .go::before {
+  content: "";
+  display: inline-block;
+  margin-right: 3px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 6px solid currentColor;
+  vertical-align: -1px;
+}
 .bar .go:active {
   transform: translateY(1px);
 }
 .bar .star {
   flex-shrink: 0;
-  min-width: 36px;
+  min-width: 28px;
   height: 36px;
-  padding: 0 3px;
+  padding: 0 2px;
   border: 1px solid var(--ink-3);
   border-radius: 4px;
   background: transparent;
@@ -302,7 +314,7 @@ h1 {
 }
 .bar .copy.small {
   flex-shrink: 0;
-  width: 36px;
+  width: 28px;
   height: 36px;
   background-size: 16px 16px;
   touch-action: manipulation;

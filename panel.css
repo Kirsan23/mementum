@@ -121,6 +121,18 @@ h1 {
   color: var(--ink);
 }
 
+/* Memes cost nothing yet: said once, plainly, above the tabs on the panel and on the site. */
+.free {
+  margin: 0;
+  padding: 4px 8px 3px;
+  border: 1px solid rgb(95 211 141 / 0.6);
+  border-radius: 4px;
+  background: rgb(95 211 141 / 0.1);
+  color: var(--green);
+  font: var(--pixel);
+  font-size: 14px;
+  line-height: 1.2;
+}
 .wait {
   margin: 0;
   padding: 4px 8px 3px;

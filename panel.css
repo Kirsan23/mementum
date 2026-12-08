@@ -214,6 +214,8 @@ h1 {
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  /* A vertical meme takes two rows; the short tiles after it fill the gap beside it. */
+  grid-auto-flow: row dense;
   gap: 5px;
   margin: 0 -4px;
   padding: 0;
@@ -238,17 +240,28 @@ h1 {
 .card {
   position: relative;
   display: block;
+  flex: 1 0 auto;
   width: 100%;
   aspect-ratio: 4 / 3;
   padding: 0;
   border: 0;
   background: var(--ink-3);
 }
+/* The poster fills the card and never sets its size: a tall picture does not stretch a short tile. */
 .card img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.grid li.tall {
+  grid-row: span 2;
+}
+/* About the height of two short tiles; the row heights settle the rest. */
+.grid li.tall .card {
+  aspect-ratio: 9 / 16;
 }
 /* The name on a dark band fading into the picture, with a shadow: readable on white and on busy posters. */
 .card .title {

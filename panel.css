@@ -103,12 +103,14 @@ h1 {
 }
 
 .tabs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   gap: 4px;
 }
+/* Three tabs share a row; «Запропонувати» and «Модерація», when shown, take the next one. */
 .tabs button {
-  padding: 5px 0 3px;
+  flex: 1 1 30%;
+  padding: 5px 4px 3px;
   border: 1px solid var(--ink-3);
   border-radius: 4px;
   background: var(--ink-2);
@@ -642,4 +644,126 @@ h1 {
 .langs button[aria-pressed="true"] {
   background: rgb(160 123 255 / 0.25);
   color: var(--cream);
+}
+
+/* ——— Bits, suggestions and moderation ——— */
+.action.bits {
+  margin-top: 6px;
+  background: var(--violet);
+  box-shadow: 0 0 10px rgb(160 123 255 / 0.5);
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 6px 0;
+}
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--muted);
+}
+.form input,
+.form textarea,
+.form select,
+.rows input,
+#mod-search {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--ink-3);
+  border-radius: 4px;
+  background: var(--ink-2);
+  color: var(--cream);
+  font: inherit;
+}
+.form textarea {
+  resize: vertical;
+}
+.form .moods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 4px 0 0;
+  border: 0;
+}
+.form .moods legend {
+  padding: 0 0 2px;
+  color: var(--muted);
+}
+.form .moods .chip {
+  flex-direction: row;
+  align-items: center;
+  padding: 2px 6px;
+  border: 1px solid var(--ink-3);
+  border-radius: 12px;
+  color: var(--cream);
+}
+.sub {
+  margin: 10px 0 4px;
+  font: var(--pixel);
+  font-size: 19px;
+}
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.rows li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: var(--ink-2);
+}
+.rows li.note {
+  background: none;
+}
+.rows li.stack {
+  flex-direction: column;
+}
+.rows .line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rows .title {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.rows .link {
+  color: var(--violet);
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.rows .state {
+  color: var(--muted);
+}
+.rows .state.added,
+.rows .state.done,
+.rows .state.active {
+  color: var(--green);
+}
+.rows .state.rejected,
+.rows .state.failed {
+  color: var(--ember);
+}
+.rows .buttons,
+.form .buttons {
+  display: flex;
+  gap: 6px;
+}
+.rows button:not(.action) {
+  padding: 4px 10px;
+  border: 1px solid var(--ink-3);
+  border-radius: 4px;
+  background: var(--ink-3);
+  color: var(--cream);
+  font: inherit;
 }

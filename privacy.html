@@ -64,7 +64,7 @@
   <body>
     <main>
       <h1>MEMEntum</h1>
-      <p class="updated">Меми на стрімі каналу KIRsan23 (розширення Twitch, сайт <a href="https://memes.strimafon.workers.dev/">memes.strimafon.workers.dev</a> і команда <code>!мем</code> у чаті) · оновлено 06.12.2026</p>
+      <p class="updated">Меми на стрімі каналу KIRsan23 (розширення Twitch, сайт <a href="https://memes.strimafon.workers.dev/">memes.strimafon.workers.dev</a> і команда <code>!мем</code> у чаті) · оновлено 19.12.2026</p>
       <nav><a href="#uk">Українська</a> · <a href="#en">English</a> · <a href="#ru">Русский</a></nav>
 
       <section id="uk" lang="uk">
@@ -78,6 +78,8 @@
           <li>Замовлення: який мем, коли, і чим скінчилося (показано, відмовлено і чому).</li>
           <li>Обрані: до 10 мемів, які ви самі додали на сайті або в панелі, разом з вашим Twitch ID — щоб команда <code>!мем 3</code> у чаті запускала саме ваш мем №3.</li>
           <li>Блокування: якщо стример або модератор заблокує вам меми — ваш ID, строк і причина.</li>
+          <li>Пропозиції мемів: посилання, назва й коментар, які ви самі надіслали, з вашим Twitch ID і ніком, а також хто з модераторів їх прийняв чи відхилив.</li>
+          <li>Оплата балами каналу чи Bits: ідентифікатор транзакції або нагороди від Twitch і сума — щоб одна оплата не спрацювала двічі й бали можна було повернути, якщо мем не показано.</li>
         </ul>
         <h3>Навіщо</h3>
         <ul>
@@ -88,7 +90,7 @@
         </ul>
         <h3>Чого не робимо</h3>
         <ul>
-          <li>Не збираємо пошту, справжнє ім'я чи платіжні дані; сервіс мемів сам не записує IP-адреси.</li>
+          <li>Не збираємо пошту, справжнє ім'я чи платіжні дані: Bits і бали списує сам Twitch, ми бачимо лише, що оплата пройшла; сервіс мемів сам не записує IP-адреси.</li>
           <li>Без cookies, реклами й аналітики. Дані не продаємо й нікому не передаємо.</li>
           <li>Вибрана мова, вхід через Twitch (токен Twitch, який показує лише, хто ви) та ідентифікатор пристрою зберігаються лише у вашому браузері. «Вийти» на сайті видаляє вхід і просить Twitch його анулювати.</li>
           <li>Для мемів без входу сервіс тримає скорочений хеш IP-адреси лише в пам'яті, щоб ліміти не можна було обійти новим пристроєм; у базу він не записується й зникає сам.</li>
@@ -98,6 +100,7 @@
           <li>Дані лежать у базі сервісу мемів на Cloudflare і в журналі програми стримера (останні 200 замовлень).</li>
           <li>Через 90 днів замовлення автоматично знеособлюються: ваш ID і нікнейм видаляються, лишається тільки статистика мемів (який мем, коли й чим скінчилося) без жодного зв'язку з вами. Блокування видаляються, коли скінчиться їхній строк або стример їх зніме.</li>
           <li>Обрані зберігаються, доки ви їх не приберете; коли ви приберете всі, запис видаляється повністю.</li>
+          <li>Пропозиції мемів видаляються через 30 днів. Якщо мем додано в каталог, у ньому лишається тільки сам мем і назва, без вашого ID.</li>
           <li>Twitch передає ваш ID за його правилами; Cloudflare обробляє технічні дані запитів (наприклад, IP) за своєю політикою.</li>
         </ul>
         <h3>Видалити дані</h3>
@@ -115,6 +118,8 @@
           <li>Orders: which meme, when, and how it ended (played, or refused and why).</li>
           <li>Favourites: up to 10 memes you added yourself on the site or in the panel, with your Twitch ID, so that <code>!meme 3</code> in chat plays your own meme #3.</li>
           <li>Blocks: if the streamer or a moderator blocks your memes, your ID, the term and the reason.</li>
+          <li>Meme suggestions: the link, title and comment you sent yourself, with your Twitch ID and nickname, and which moderator accepted or declined them.</li>
+          <li>Payment with channel points or Bits: Twitch's transaction or redemption id and the amount, so one payment never counts twice and points can be returned when a meme did not play.</li>
         </ul>
         <h3>Why</h3>
         <ul>
@@ -125,7 +130,7 @@
         </ul>
         <h3>What we don't do</h3>
         <ul>
-          <li>We don't collect e-mail, real names or payment data; the meme service itself does not record IP addresses.</li>
+          <li>We don't collect e-mail, real names or payment data: Twitch itself takes the Bits and points, we only see that the payment went through; the meme service itself does not record IP addresses.</li>
           <li>No cookies, ads or analytics. We don't sell or share the data with anyone.</li>
           <li>The language you pick, your Twitch sign-in (a Twitch token that only tells who you are) and the device id are kept only in your browser. «Sign out» on the site removes the sign-in and asks Twitch to revoke it.</li>
           <li>For memes sent without signing in, the service keeps a short hash of the IP address in memory only, so a new device does not get around the limits; it is never written to the database and goes away by itself.</li>
@@ -135,6 +140,7 @@
           <li>The data is kept in the meme service's database on Cloudflare and in the streamer's app log (the last 200 orders).</li>
           <li>After 90 days orders are anonymised automatically: your ID and nickname are deleted and only meme statistics remain (which meme, when and how it ended), with no link to you. Blocks are deleted when they run out or the streamer lifts them.</li>
           <li>Favourites are kept until you remove them; once you remove them all, the record is deleted entirely.</li>
+          <li>Meme suggestions are deleted after 30 days. If a meme was added to the catalogue, only the meme and its title stay there, without your ID.</li>
           <li>Twitch shares your ID under its own rules; Cloudflare handles technical request data (such as IP) under its own policy.</li>
         </ul>
         <h3>Deleting your data</h3>
@@ -152,6 +158,8 @@
           <li>Заказы: какой мем, когда и чем закончилось (показан, отказано и почему).</li>
           <li>Избранное: до 10 мемов, которые вы сами добавили на сайте или в панели, вместе с вашим Twitch ID — чтобы команда <code>!мем 3</code> в чате запускала именно ваш мем №3.</li>
           <li>Блокировки: если стример или модератор заблокирует вам мемы — ваш ID, срок и причина.</li>
+          <li>Предложения мемов: ссылка, название и комментарий, которые вы сами отправили, с вашим Twitch ID и ником, а также кто из модераторов их принял или отклонил.</li>
+          <li>Оплата баллами канала или Bits: идентификатор транзакции или награды от Twitch и сумма — чтобы одна оплата не сработала дважды и баллы можно было вернуть, если мем не показан.</li>
         </ul>
         <h3>Зачем</h3>
         <ul>
@@ -162,7 +170,7 @@
         </ul>
         <h3>Чего не делаем</h3>
         <ul>
-          <li>Не собираем почту, настоящее имя и платёжные данные; сервис мемов сам не записывает IP-адреса.</li>
+          <li>Не собираем почту, настоящее имя и платёжные данные: Bits и баллы списывает сам Twitch, мы видим только, что оплата прошла; сервис мемов сам не записывает IP-адреса.</li>
           <li>Без cookies, рекламы и аналитики. Данные не продаём и никому не передаём.</li>
           <li>Выбранный язык, вход через Twitch (токен Twitch, который говорит только, кто вы) и идентификатор устройства хранятся только в вашем браузере. «Выйти» на сайте удаляет вход и просит Twitch его аннулировать.</li>
           <li>Для мемов без входа сервис держит сокращённый хеш IP-адреса только в памяти, чтобы лимиты нельзя было обойти новым устройством; в базу он не записывается и исчезает сам.</li>
@@ -172,6 +180,7 @@
           <li>Данные лежат в базе сервиса мемов на Cloudflare и в журнале программы стримера (последние 200 заказов).</li>
           <li>Через 90 дней заказы автоматически обезличиваются: ваш ID и никнейм удаляются, остаётся только статистика мемов (какой мем, когда и чем закончилось) без всякой связи с вами. Блокировки удаляются, когда истечёт срок или стример их снимет.</li>
           <li>Избранное хранится, пока вы его не уберёте; когда вы уберёте всё, запись удаляется полностью.</li>
+          <li>Предложения мемов удаляются через 30 дней. Если мем добавлен в каталог, в нём остаётся только сам мем и название, без вашего ID.</li>
           <li>Twitch передаёт ваш ID по своим правилам; Cloudflare обрабатывает технические данные запросов (например, IP) по своей политике.</li>
         </ul>
         <h3>Удалить данные</h3>

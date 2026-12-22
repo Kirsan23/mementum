@@ -64,7 +64,7 @@
   <body>
     <main>
       <h1>MEMEntum</h1>
-      <p class="updated">Меми на стрімі каналу KIRsan23 (розширення Twitch, сайт <a href="https://memes.strimafon.workers.dev/">memes.strimafon.workers.dev</a> і команда <code>!мем</code> у чаті) · оновлено 19.12.2026</p>
+      <p class="updated">Меми на стрімі каналу KIRsan23 (розширення Twitch, сайт <a href="https://memes.strimafon.workers.dev/">memes.strimafon.workers.dev</a> і команда <code>!мем</code> у чаті) · оновлено 22.12.2026</p>
       <nav><a href="#uk">Українська</a> · <a href="#en">English</a> · <a href="#ru">Русский</a></nav>
 
       <section id="uk" lang="uk">
@@ -78,6 +78,7 @@
           <li>Замовлення: який мем, коли, і чим скінчилося (показано, відмовлено і чому).</li>
           <li>Обрані: до 10 мемів, які ви самі додали на сайті або в панелі, разом з вашим Twitch ID — щоб команда <code>!мем 3</code> у чаті запускала саме ваш мем №3.</li>
           <li>Блокування: якщо стример або модератор заблокує вам меми — ваш ID, строк і причина.</li>
+          <li>Знижки: якщо стример дав вам знижку чи безкоштовні меми — ваш Twitch ID, нік, розмір знижки й строк.</li>
           <li>Пропозиції мемів: посилання, назва й коментар, які ви самі надіслали, з вашим Twitch ID і ніком, а також хто з модераторів їх прийняв чи відхилив.</li>
           <li>Оплата балами каналу чи Bits: ідентифікатор транзакції або нагороди від Twitch і сума — щоб одна оплата не спрацювала двічі й бали можна було повернути, якщо мем не показано.</li>
         </ul>
@@ -100,7 +101,8 @@
           <li>Дані лежать у базі сервісу мемів на Cloudflare і в журналі програми стримера (останні 200 замовлень).</li>
           <li>Через 90 днів замовлення автоматично знеособлюються: ваш ID і нікнейм видаляються, лишається тільки статистика мемів (який мем, коли й чим скінчилося) без жодного зв'язку з вами. Блокування видаляються, коли скінчиться їхній строк або стример їх зніме.</li>
           <li>Обрані зберігаються, доки ви їх не приберете; коли ви приберете всі, запис видаляється повністю.</li>
-          <li>Пропозиції мемів видаляються через 30 днів. Якщо мем додано в каталог, у ньому лишається тільки сам мем і назва, без вашого ID.</li>
+          <li>Пропозиції мемів видаляються через 30 днів. Якщо мем додано в каталог, він пам'ятає ваш Twitch ID як автора (без ніка, посилання й коментаря), щоб рахувати, скільки разів грали ваші меми, для знижки авторам. ID видаляється разом із мемом або на ваше прохання.</li>
+          <li>Знижки видаляються, коли стример їх прибере; строк, що минув, більше не діє.</li>
           <li>Twitch передає ваш ID за його правилами; Cloudflare обробляє технічні дані запитів (наприклад, IP) за своєю політикою.</li>
         </ul>
         <h3>Видалити дані</h3>
@@ -118,6 +120,7 @@
           <li>Orders: which meme, when, and how it ended (played, or refused and why).</li>
           <li>Favourites: up to 10 memes you added yourself on the site or in the panel, with your Twitch ID, so that <code>!meme 3</code> in chat plays your own meme #3.</li>
           <li>Blocks: if the streamer or a moderator blocks your memes, your ID, the term and the reason.</li>
+          <li>Discounts: if the streamer gave you a discount or free memes, your Twitch ID, nickname, the discount and its term.</li>
           <li>Meme suggestions: the link, title and comment you sent yourself, with your Twitch ID and nickname, and which moderator accepted or declined them.</li>
           <li>Payment with channel points or Bits: Twitch's transaction or redemption id and the amount, so one payment never counts twice and points can be returned when a meme did not play.</li>
         </ul>
@@ -140,7 +143,8 @@
           <li>The data is kept in the meme service's database on Cloudflare and in the streamer's app log (the last 200 orders).</li>
           <li>After 90 days orders are anonymised automatically: your ID and nickname are deleted and only meme statistics remain (which meme, when and how it ended), with no link to you. Blocks are deleted when they run out or the streamer lifts them.</li>
           <li>Favourites are kept until you remove them; once you remove them all, the record is deleted entirely.</li>
-          <li>Meme suggestions are deleted after 30 days. If a meme was added to the catalogue, only the meme and its title stay there, without your ID.</li>
+          <li>Meme suggestions are deleted after 30 days. If a meme was added to the catalogue, it keeps your Twitch ID as its author (without your nickname, the link or your comment), to count how often your memes played for the authors' discount. The ID is deleted with the meme or when you ask.</li>
+          <li>Discounts are deleted when the streamer removes them; an expired one no longer applies.</li>
           <li>Twitch shares your ID under its own rules; Cloudflare handles technical request data (such as IP) under its own policy.</li>
         </ul>
         <h3>Deleting your data</h3>
@@ -158,6 +162,7 @@
           <li>Заказы: какой мем, когда и чем закончилось (показан, отказано и почему).</li>
           <li>Избранное: до 10 мемов, которые вы сами добавили на сайте или в панели, вместе с вашим Twitch ID — чтобы команда <code>!мем 3</code> в чате запускала именно ваш мем №3.</li>
           <li>Блокировки: если стример или модератор заблокирует вам мемы — ваш ID, срок и причина.</li>
+          <li>Скидки: если стример дал вам скидку или бесплатные мемы — ваш Twitch ID, ник, размер скидки и срок.</li>
           <li>Предложения мемов: ссылка, название и комментарий, которые вы сами отправили, с вашим Twitch ID и ником, а также кто из модераторов их принял или отклонил.</li>
           <li>Оплата баллами канала или Bits: идентификатор транзакции или награды от Twitch и сумма — чтобы одна оплата не сработала дважды и баллы можно было вернуть, если мем не показан.</li>
         </ul>
@@ -180,7 +185,8 @@
           <li>Данные лежат в базе сервиса мемов на Cloudflare и в журнале программы стримера (последние 200 заказов).</li>
           <li>Через 90 дней заказы автоматически обезличиваются: ваш ID и никнейм удаляются, остаётся только статистика мемов (какой мем, когда и чем закончилось) без всякой связи с вами. Блокировки удаляются, когда истечёт срок или стример их снимет.</li>
           <li>Избранное хранится, пока вы его не уберёте; когда вы уберёте всё, запись удаляется полностью.</li>
-          <li>Предложения мемов удаляются через 30 дней. Если мем добавлен в каталог, в нём остаётся только сам мем и название, без вашего ID.</li>
+          <li>Предложения мемов удаляются через 30 дней. Если мем добавлен в каталог, он помнит ваш Twitch ID как автора (без ника, ссылки и комментария), чтобы считать, сколько раз играли ваши мемы, для скидки авторам. ID удаляется вместе с мемом или по вашей просьбе.</li>
+          <li>Скидки удаляются, когда стример их уберёт; истёкший срок больше не действует.</li>
           <li>Twitch передаёт ваш ID по своим правилам; Cloudflare обрабатывает технические данные запросов (например, IP) по своей политике.</li>
         </ul>
         <h3>Удалить данные</h3>

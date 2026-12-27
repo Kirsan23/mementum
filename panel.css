@@ -285,6 +285,27 @@ h1 {
   pointer-events: none;
 }
 /* Every button under a meme is square, 36px (30px in a narrow tile): a thumb on a phone hits it, not its neighbour. */
+/* ✎ in the corner of the poster, for those who may change memes. The negative margin keeps the tile's height. */
+.grid .edit {
+  display: none;
+}
+.grid.can-edit .edit {
+  position: relative;
+  z-index: 1;
+  display: block;
+  align-self: flex-end;
+  width: 32px;
+  height: 32px;
+  margin: -37px 5px 5px 0;
+  padding: 0;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  background: rgb(18 14 23 / 0.85);
+  color: var(--gold);
+  font-size: 16px;
+  line-height: 1;
+  touch-action: manipulation;
+}
 .bar {
   display: flex;
   align-items: center;
@@ -836,4 +857,27 @@ h1 {
   width: 2px;
   background: var(--cream);
   pointer-events: none;
+}
+
+.cut-editor > button {
+  padding: 6px 10px;
+  border: 1px solid var(--violet);
+  border-radius: 4px;
+  background: var(--ink-2);
+  color: var(--cream);
+  font: inherit;
+}
+/* Long forms scroll; saving stays in reach. */
+.meme-editor {
+  margin: 0;
+}
+.meme-editor > .buttons {
+  position: sticky;
+  bottom: -10px;
+  margin: 0 -10px;
+  padding: 8px 10px 10px;
+  background: var(--ink);
+}
+.meme-editor > .buttons .action {
+  flex: 1;
 }

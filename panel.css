@@ -289,7 +289,7 @@ h1 {
 .grid .edit {
   display: none;
 }
-.grid.can-edit .edit {
+.can-edit .grid .edit {
   position: relative;
   z-index: 1;
   display: block;
@@ -305,6 +305,54 @@ h1 {
   font-size: 16px;
   line-height: 1;
   touch-action: manipulation;
+}
+/* A favourite's quick number in the other corner: «+ №» to ask for one, the chat command once it has it. */
+.grid .quick {
+  position: relative;
+  z-index: 1;
+  align-self: flex-start;
+  min-width: 32px;
+  height: 32px;
+  margin: -37px 0 5px 5px;
+  padding: 2px 7px 0;
+  border: 1px solid var(--cream);
+  border-radius: 4px;
+  background: rgb(18 14 23 / 0.85);
+  color: var(--cream);
+  font: var(--pixel);
+  font-size: 16px;
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+.grid .quick:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.grid .quick[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--ink);
+}
+.grid li.note {
+  grid-column: 1 / -1;
+  border: 0;
+  background: none;
+}
+/* A favourite the streamer took off: nothing to launch, only to take out. */
+.grid li.gone {
+  gap: 8px;
+  justify-content: space-between;
+  padding: 8px;
+}
+.grid li.gone .quick {
+  margin: 0;
+}
+.grid li.gone .remove {
+  height: 32px;
+  border: 1px solid var(--ink-3);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--cream);
 }
 .bar {
   display: flex;
@@ -437,7 +485,6 @@ h1 {
 .page p {
   margin: 0;
 }
-.favourites,
 .mine {
   display: flex;
   flex-direction: column;
@@ -446,60 +493,13 @@ h1 {
   padding: 0;
   list-style: none;
 }
-.favourites li {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 6px 4px 4px;
-  border-radius: 4px;
-  background: var(--ink-2);
+#favourites {
+  margin-top: 6px;
 }
-.favourites li.note {
-  background: none;
-}
-.favourites .slot {
-  flex: none;
-  min-width: 24px;
-  padding: 2px 0 0;
-  border-radius: 3px;
-  background: var(--gold);
-  color: var(--ink);
-  font: var(--pixel);
-  font-size: 17px;
-  text-align: center;
-}
-.favourites .title {
-  flex: 1;
-  min-width: 0;
-  padding: 0;
-  border: 0;
-  background: none;
-  text-align: left;
-  overflow-wrap: anywhere;
-}
-.favourites .title:disabled {
-  color: var(--muted);
-  cursor: default;
-}
-.favourites code,
 .chat-line code {
   color: var(--gold);
   font-family: ui-monospace, Consolas, monospace;
   white-space: nowrap;
-}
-.favourites .remove {
-  flex: none;
-  width: 22px;
-  height: 22px;
-  padding: 0;
-  border: 1px solid var(--ink-3);
-  border-radius: 4px;
-  background: transparent;
-  color: var(--muted);
-}
-.favourites .remove:hover {
-  border-color: var(--ember);
-  color: var(--ember);
 }
 .mine li {
   display: grid;

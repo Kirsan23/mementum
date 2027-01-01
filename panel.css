@@ -698,6 +698,10 @@ h1 {
   color: var(--gold);
   line-height: 1.3;
 }
+.card .title .jumps,
+.note.jumps {
+  color: var(--gold);
+}
 .action.coins-pay {
   margin-top: 6px;
   background: var(--gold);

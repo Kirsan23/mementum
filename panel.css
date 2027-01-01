@@ -702,6 +702,26 @@ h1 {
 .note.jumps {
   color: var(--gold);
 }
+.times {
+  display: flex;
+  gap: 6px;
+  margin: 6px 0;
+}
+.times[hidden] {
+  display: none;
+}
+.times button {
+  flex: 1;
+  min-height: 36px;
+  font-weight: 700;
+  border: 1px solid var(--ink-3);
+  background: var(--ink-2);
+  color: var(--cream);
+}
+.times button[aria-pressed="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
 .action.coins-pay {
   margin-top: 6px;
   background: var(--gold);

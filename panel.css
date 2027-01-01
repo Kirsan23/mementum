@@ -285,6 +285,14 @@ h1 {
   text-overflow: ellipsis;
   pointer-events: none;
 }
+/* Who suggested the meme, under its name. */
+.card .title small {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 /* Every button under a meme is square, 36px (30px in a narrow tile): a thumb on a phone hits it, not its neighbour. */
 /* ✎ in the corner of the poster, for those who may change memes. The negative margin keeps the tile's height. */
 .grid .edit {
@@ -666,6 +674,18 @@ h1 {
 .langs button[aria-pressed="true"] {
   background: rgb(160 123 255 / 0.25);
   color: var(--cream);
+}
+
+/* The panel on Twitch's site is 318px wide, so a wider one is the phone app. Its frame is short and ends where Twitch
+   wants it to: the languages go above the header and scroll away, and the whole height is left to the memes. */
+@media (min-width: 340px) {
+  .panel:not(.site) > .foot {
+    position: static;
+    order: -1;
+    margin: 0;
+    padding: 0;
+    background: none;
+  }
 }
 
 /* ——— Memcoins, Bits, suggestions and moderation ——— */

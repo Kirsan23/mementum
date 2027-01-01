@@ -31,6 +31,7 @@
         </div>
       </header>
       <p class="free" id="free"></p>
+      <p class="coins" id="coins" hidden></p>
       <nav class="tabs" role="tablist">
         <button type="button" role="tab" id="tab-catalog" data-tab="catalog" aria-selected="true"></button>
         <button type="button" role="tab" id="tab-favourites" data-tab="favourites" aria-selected="false"></button>
@@ -63,6 +64,7 @@
 
       <section class="page" id="page-mine" role="tabpanel" aria-labelledby="tab-mine" hidden>
         <ul class="mine" id="mine"></ul>
+        <p class="note" id="coins-about" hidden></p>
       </section>
 
       <section class="page" id="page-suggest" role="tabpanel" aria-labelledby="tab-suggest" hidden>
@@ -113,6 +115,7 @@
             <span id="sheet-copy"></span>
           </div>
           <button type="button" class="action" id="launch"></button>
+          <button type="button" class="action coins-pay" id="launch-coins" hidden></button>
           <button type="button" class="action bits" id="launch-bits" hidden></button>
           <p class="note" id="points-hint" hidden></p>
           <p class="note" id="price-note" hidden></p>

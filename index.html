@@ -35,6 +35,8 @@
         <button type="button" role="tab" id="tab-catalog" data-tab="catalog" aria-selected="true"></button>
         <button type="button" role="tab" id="tab-favourites" data-tab="favourites" aria-selected="false"></button>
         <button type="button" role="tab" id="tab-mine" data-tab="mine" aria-selected="false"></button>
+        <button type="button" role="tab" id="tab-suggest" data-tab="suggest" aria-selected="false" hidden></button>
+        <button type="button" role="tab" id="tab-mod" data-tab="mod" aria-selected="false" hidden></button>
       </nav>
       <p class="wait" id="wait" hidden></p>
       <div class="share" id="share" hidden>
@@ -63,6 +65,42 @@
         <ul class="mine" id="mine"></ul>
       </section>
 
+      <section class="page" id="page-suggest" role="tabpanel" aria-labelledby="tab-suggest" hidden>
+        <p class="note" id="suggest-intro"></p>
+        <form class="form" id="suggest-form">
+          <label><span id="suggest-link-label"></span><input type="url" id="suggest-link" required maxlength="300" autocomplete="off" /></label>
+          <label><span id="suggest-title-label"></span><input type="text" id="suggest-title" required maxlength="60" autocomplete="off" /></label>
+          <label><span id="suggest-note-label"></span><textarea id="suggest-note" maxlength="200" rows="2"></textarea></label>
+          <button type="submit" class="action" id="suggest-send"></button>
+          <p class="result" id="suggest-result" role="status"></p>
+        </form>
+        <h2 class="sub" id="suggest-mine-title"></h2>
+        <ul class="rows" id="suggest-mine"></ul>
+      </section>
+
+      <section class="page" id="page-mod" role="tabpanel" aria-labelledby="tab-mod" hidden>
+        <p class="result" id="mod-result" role="status"></p>
+        <div id="mod-suggestions-block">
+          <h2 class="sub" id="mod-suggestions-title"></h2>
+          <ul class="rows" id="mod-suggestions"></ul>
+        </div>
+        <div id="mod-add-block">
+          <h2 class="sub" id="mod-add-title"></h2>
+          <form class="form" id="mod-add-form">
+            <label><span id="mod-add-link-label"></span><input type="url" id="mod-add-link" required maxlength="300" autocomplete="off" /></label>
+            <label><span id="mod-add-name-label"></span><input type="text" id="mod-add-name" required maxlength="60" autocomplete="off" /></label>
+            <button type="submit" class="action" id="mod-add-send"></button>
+          </form>
+        </div>
+        <div id="mod-memes-block">
+          <h2 class="sub" id="mod-memes-title"></h2>
+          <input type="search" id="mod-search" autocomplete="off" />
+          <ul class="rows" id="mod-memes"></ul>
+        </div>
+        <h2 class="sub" id="mod-tasks-title"></h2>
+        <ul class="rows" id="mod-tasks"></ul>
+      </section>
+
       <p class="toast" id="toast" role="status" hidden></p>
       <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-title">
         <div class="sheet-body">
@@ -75,10 +113,17 @@
             <span id="sheet-copy"></span>
           </div>
           <button type="button" class="action" id="launch"></button>
+          <button type="button" class="action bits" id="launch-bits" hidden></button>
+          <p class="note" id="points-hint" hidden></p>
+          <p class="note" id="price-note" hidden></p>
           <button type="button" class="favourite" id="favourite" aria-pressed="false"></button>
           <p class="result" id="result" role="status"></p>
           <button type="button" class="close" id="close"></button>
         </div>
+      </div>
+
+      <div class="sheet" id="edit-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="edit-title">
+        <div class="sheet-body" id="edit-body"></div>
       </div>
 
       <footer class="foot">

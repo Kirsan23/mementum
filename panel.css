@@ -215,7 +215,8 @@ h1 {
 /* The grid reaches a little into the panel's margin: in Twitch's 318px panel every pixel goes to the launch button. */
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  /* Two tiles in Twitch's 318px panel and on a phone, more where the panel is opened in a wide window of its own. */
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
   /* A vertical meme takes two rows; the short tiles after it fill the gap beside it. */
   grid-auto-flow: row dense;
   gap: 5px;

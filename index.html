@@ -34,6 +34,7 @@
       <p class="coins" id="coins" hidden></p>
       <nav class="tabs" role="tablist">
         <button type="button" role="tab" id="tab-catalog" data-tab="catalog" aria-selected="true"></button>
+        <button type="button" role="tab" id="tab-veils" data-tab="veils" aria-selected="false" hidden></button>
         <button type="button" role="tab" id="tab-favourites" data-tab="favourites" aria-selected="false"></button>
         <button type="button" role="tab" id="tab-mine" data-tab="mine" aria-selected="false"></button>
         <button type="button" role="tab" id="tab-suggest" data-tab="suggest" aria-selected="false" hidden></button>
@@ -54,6 +55,11 @@
         <div class="moods" id="moods"></div>
         <p class="note" id="catalog-note"></p>
         <ul class="grid" id="grid"></ul>
+      </section>
+
+      <section class="page" id="page-veils" role="tabpanel" aria-labelledby="tab-veils" hidden>
+        <p class="note" id="veils-intro"></p>
+        <ul class="grid" id="veils"></ul>
       </section>
 
       <section class="page" id="page-favourites" role="tabpanel" aria-labelledby="tab-favourites" hidden>

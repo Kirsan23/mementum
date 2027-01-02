@@ -754,6 +754,9 @@ h1 {
   gap: 2px;
   margin: 0;
 }
+.sets small span {
+  white-space: nowrap;
+}
 .form {
   display: flex;
   flex-direction: column;

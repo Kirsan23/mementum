@@ -32,6 +32,7 @@
       </header>
       <p class="free" id="free"></p>
       <p class="coins" id="coins" hidden></p>
+      <button type="button" class="action coins-pay get" id="coins-get" hidden></button>
       <nav class="tabs" role="tablist">
         <button type="button" role="tab" id="tab-catalog" data-tab="catalog" aria-selected="true"></button>
         <button type="button" role="tab" id="tab-veils" data-tab="veils" aria-selected="false" hidden></button>
@@ -126,11 +127,25 @@
           <button type="button" class="action" id="launch"></button>
           <button type="button" class="action coins-pay" id="launch-coins" hidden></button>
           <button type="button" class="action bits" id="launch-bits" hidden></button>
+          <p class="rule" id="price-rule" hidden></p>
           <p class="note" id="points-hint" hidden></p>
           <p class="note" id="price-note" hidden></p>
           <button type="button" class="favourite" id="favourite" aria-pressed="false"></button>
           <p class="result" id="result" role="status"></p>
           <button type="button" class="close" id="close"></button>
+        </div>
+      </div>
+
+      <div class="sheet" id="sets-sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sets-title">
+        <div class="sheet-body">
+          <h2 id="sets-title"></h2>
+          <p class="coins" id="sets-balance" hidden></p>
+          <div class="sets" id="sets-list"></div>
+          <p class="note" id="sets-points"></p>
+          <p class="rule" id="sets-rule"></p>
+          <p class="note" id="sets-about"></p>
+          <p class="result" id="sets-result" role="status"></p>
+          <button type="button" class="close" id="sets-close"></button>
         </div>
       </div>
 
